@@ -1,0 +1,33 @@
+{
+  "compilerOptions": {
+    /* Output */
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    /* JS target */
+    "target": "ES2020",
+    "module": "NodeNext",          
+    "moduleResolution": "NodeNext",   
+    "resolveJsonModule": true,
+
+    /* Imports y compatibilidad */
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+
+    /* Types */
+    "types": ["node"],
+
+    /* Debug */
+    "sourceMap": true,
+
+    /* Reglas estrictas */
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+
+    /* Perf */
+    "skipLibCheck": true
+  },
+  "include": ["src"],                      
+  "exclude": ["node_modules", "dist", "*.config.*"] 
+}
